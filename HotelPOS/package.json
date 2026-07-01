@@ -1,0 +1,24 @@
+{
+  "name": "hotelpos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/free-ports.js 3001 5173 5175",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node server/index.js",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "node server/seed-cli.js",
+    "reset": "node scripts/reset-service.js",
+    "build": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "sql.js": "^1.12.0",
+    "uuid": "^11.0.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

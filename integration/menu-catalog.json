@@ -1,0 +1,250 @@
+{
+  "version": 3,
+  "legacyRenames": {
+    "Grand Hotel Mumbai": "Skyline Restaurant",
+    "Bay View Hotel Goa": "All-Day Café"
+  },
+  "aliases": {},
+  "outlets": {
+    "Skyline Restaurant": {
+      "ingredients": [
+        { "name": "Chicken Breast", "category": "Meat", "baseUnit": "g", "parLevel": 5000, "reorderQty": 8000, "price": 0.00035, "vendor": "FreshMeats", "leadDays": 1, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Onion", "category": "Vegetables", "baseUnit": "g", "parLevel": 8000, "reorderQty": 12000, "price": 0.00002, "vendor": "VegSupply", "leadDays": 1, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Tomato", "category": "Vegetables", "baseUnit": "g", "parLevel": 5000, "reorderQty": 8000, "price": 0.00003, "vendor": "VegSupply", "leadDays": 1, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Cooking Oil", "category": "Oils", "baseUnit": "ml", "parLevel": 10000, "reorderQty": 15000, "price": 0.000012, "vendor": "OilMart", "leadDays": 3, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Butter", "category": "Dairy", "baseUnit": "g", "parLevel": 2000, "reorderQty": 3000, "price": 0.00045, "vendor": "DairyFarm", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Fresh Cream", "category": "Dairy", "baseUnit": "ml", "parLevel": 2000, "reorderQty": 4000, "price": 0.00022, "vendor": "DairyFarm", "leadDays": 2, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Paneer", "category": "Dairy", "baseUnit": "g", "parLevel": 3000, "reorderQty": 5000, "price": 0.00045, "vendor": "DairyFarm", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Garam Masala", "category": "Spices", "baseUnit": "g", "parLevel": 500, "reorderQty": 1000, "price": 0.00055, "vendor": "SpiceMart", "leadDays": 5, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Salt", "category": "Spices", "baseUnit": "g", "parLevel": 2000, "reorderQty": 4000, "price": 0.000005, "vendor": "SpiceMart", "leadDays": 5, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Dal (Black Lentils)", "category": "Grains", "baseUnit": "g", "parLevel": 5000, "reorderQty": 8000, "price": 0.00012, "vendor": "GrainMasters", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Milk", "category": "Dairy", "baseUnit": "ml", "parLevel": 5000, "reorderQty": 8000, "price": 0.000008, "vendor": "DairyFarm", "leadDays": 1, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "All-Purpose Flour", "category": "Grains", "baseUnit": "g", "parLevel": 8000, "reorderQty": 12000, "price": 0.00006, "vendor": "GrainMasters", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Yogurt", "category": "Dairy", "baseUnit": "g", "parLevel": 3000, "reorderQty": 5000, "price": 0.00006, "vendor": "DairyFarm", "leadDays": 1, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Garlic", "category": "Vegetables", "baseUnit": "g", "parLevel": 1000, "reorderQty": 2000, "price": 0.00004, "vendor": "VegSupply", "leadDays": 1, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Mango Pulp", "category": "Beverages", "baseUnit": "ml", "parLevel": 3000, "reorderQty": 5000, "price": 0.000015, "vendor": "FruitCo", "leadDays": 2, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Tea Leaves", "category": "Beverages", "baseUnit": "g", "parLevel": 500, "reorderQty": 1000, "price": 0.0002, "vendor": "TeaHouse", "leadDays": 3, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Cardamom", "category": "Spices", "baseUnit": "g", "parLevel": 200, "reorderQty": 400, "price": 0.001, "vendor": "SpiceMart", "leadDays": 5, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Sugar", "category": "Spices", "baseUnit": "g", "parLevel": 5000, "reorderQty": 8000, "price": 0.00004, "vendor": "GrainMasters", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] }
+      ],
+      "menuItems": [
+        {
+          "name": "Butter Chicken",
+          "category": "Mains",
+          "sellingPrice": 420,
+          "recipe": {
+            "ingredients": [
+              { "name": "Chicken Breast", "qty": 250 },
+              { "name": "Tomato", "qty": 100 },
+              { "name": "Fresh Cream", "qty": 50 },
+              { "name": "Garam Masala", "qty": 20 },
+              { "name": "Butter", "qty": 30 },
+              { "name": "Onion", "qty": 50 }
+            ]
+          }
+        },
+        {
+          "name": "Dal Makhani",
+          "category": "Mains",
+          "sellingPrice": 280,
+          "recipe": {
+            "ingredients": [
+              { "name": "Dal (Black Lentils)", "qty": 100 },
+              { "name": "Onion", "qty": 50 },
+              { "name": "Tomato", "qty": 30 },
+              { "name": "Butter", "qty": 20 },
+              { "name": "Fresh Cream", "qty": 30 }
+            ]
+          }
+        },
+        {
+          "name": "Paneer Tikka",
+          "category": "Starters",
+          "sellingPrice": 320,
+          "recipe": {
+            "ingredients": [
+              { "name": "Paneer", "qty": 200 },
+              { "name": "Yogurt", "qty": 80 },
+              { "name": "Garam Masala", "qty": 15 },
+              { "name": "Cooking Oil", "qty": 30 },
+              { "name": "Onion", "qty": 40 }
+            ]
+          }
+        },
+        {
+          "name": "Garlic Naan",
+          "category": "Breads",
+          "sellingPrice": 60,
+          "recipe": {
+            "ingredients": [
+              { "name": "All-Purpose Flour", "qty": 120 },
+              { "name": "Butter", "qty": 15 },
+              { "name": "Garlic", "qty": 10 },
+              { "name": "Milk", "qty": 40 },
+              { "name": "Salt", "qty": 3 }
+            ]
+          }
+        },
+        {
+          "name": "Mango Lassi",
+          "category": "Beverages",
+          "sellingPrice": 120,
+          "recipe": {
+            "ingredients": [
+              { "name": "Milk", "qty": 200 },
+              { "name": "Yogurt", "qty": 100 },
+              { "name": "Mango Pulp", "qty": 80 },
+              { "name": "Sugar", "qty": 15 }
+            ]
+          }
+        },
+        {
+          "name": "Masala Chai",
+          "category": "Beverages",
+          "sellingPrice": 80,
+          "recipe": {
+            "ingredients": [
+              { "name": "Milk", "qty": 180 },
+              { "name": "Tea Leaves", "qty": 5 },
+              { "name": "Cardamom", "qty": 2 },
+              { "name": "Sugar", "qty": 10 }
+            ]
+          }
+        }
+      ]
+    },
+    "Rooftop Bar": {
+      "ingredients": [
+        { "name": "Fresh Mint", "category": "Vegetables", "baseUnit": "g", "parLevel": 300, "reorderQty": 600, "price": 0.00008, "vendor": "VegSupply", "leadDays": 1, "conversions": [{ "unit": "bunch", "factor": 50 }] },
+        { "name": "Lime Juice", "category": "Liquids", "baseUnit": "ml", "parLevel": 2000, "reorderQty": 4000, "price": 0.00001, "vendor": "FruitCo", "leadDays": 1, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "White Rum", "category": "Liquor", "baseUnit": "ml", "parLevel": 5000, "reorderQty": 8000, "price": 0.00035, "vendor": "SpiritHub", "leadDays": 3, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Whiskey", "category": "Liquor", "baseUnit": "ml", "parLevel": 4000, "reorderQty": 6000, "price": 0.00055, "vendor": "SpiritHub", "leadDays": 3, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Soda Water", "category": "Liquids", "baseUnit": "ml", "parLevel": 8000, "reorderQty": 12000, "price": 0.000004, "vendor": "BeverageCo", "leadDays": 1, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Sugar Syrup", "category": "Liquids", "baseUnit": "ml", "parLevel": 3000, "reorderQty": 5000, "price": 0.000008, "vendor": "BeverageCo", "leadDays": 2, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Coconut Cream", "category": "Liquids", "baseUnit": "ml", "parLevel": 3000, "reorderQty": 5000, "price": 0.00002, "vendor": "LocalFarm", "leadDays": 2, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Pineapple Juice", "category": "Liquids", "baseUnit": "ml", "parLevel": 4000, "reorderQty": 6000, "price": 0.000012, "vendor": "FruitCo", "leadDays": 2, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Mixed Nuts", "category": "Snacks", "baseUnit": "g", "parLevel": 2000, "reorderQty": 4000, "price": 0.00018, "vendor": "SnackSupply", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Eggs", "category": "Dairy", "baseUnit": "piece", "parLevel": 60, "reorderQty": 120, "price": 8, "vendor": "LocalFarm", "leadDays": 1, "conversions": [{ "unit": "dozen", "factor": 12 }] }
+      ],
+      "menuItems": [
+        {
+          "name": "Classic Mojito",
+          "category": "Cocktails",
+          "sellingPrice": 450,
+          "recipe": {
+            "ingredients": [
+              { "name": "Fresh Mint", "qty": 15 },
+              { "name": "Lime Juice", "qty": 30 },
+              { "name": "White Rum", "qty": 60 },
+              { "name": "Soda Water", "qty": 120 },
+              { "name": "Sugar Syrup", "qty": 20 }
+            ]
+          }
+        },
+        {
+          "name": "Whiskey Sour",
+          "category": "Cocktails",
+          "sellingPrice": 550,
+          "recipe": {
+            "ingredients": [
+              { "name": "Whiskey", "qty": 60 },
+              { "name": "Lime Juice", "qty": 25 },
+              { "name": "Sugar Syrup", "qty": 20 },
+              { "name": "Eggs", "qty": 1 }
+            ]
+          }
+        },
+        {
+          "name": "Bar Snacks Platter",
+          "category": "Snacks",
+          "sellingPrice": 380,
+          "recipe": {
+            "ingredients": [{ "name": "Mixed Nuts", "qty": 150 }]
+          }
+        },
+        {
+          "name": "Virgin Colada",
+          "category": "Mocktails",
+          "sellingPrice": 280,
+          "recipe": {
+            "ingredients": [
+              { "name": "Coconut Cream", "qty": 80 },
+              { "name": "Pineapple Juice", "qty": 150 },
+              { "name": "Sugar Syrup", "qty": 15 }
+            ]
+          }
+        }
+      ]
+    },
+    "All-Day Café": {
+      "ingredients": [
+        { "name": "Avocado", "category": "Vegetables", "baseUnit": "g", "parLevel": 2000, "reorderQty": 4000, "price": 0.00025, "vendor": "VegSupply", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }, { "unit": "piece", "factor": 200 }] },
+        { "name": "Bread Loaf", "category": "Bakery", "baseUnit": "piece", "parLevel": 20, "reorderQty": 40, "price": 45, "vendor": "BakeHouse", "leadDays": 1, "conversions": [{ "unit": "slice", "factor": 0.05 }] },
+        { "name": "Coffee Beans", "category": "Beverages", "baseUnit": "g", "parLevel": 2000, "reorderQty": 4000, "price": 0.00035, "vendor": "CoffeeRoasters", "leadDays": 3, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Blueberries", "category": "Fruits", "baseUnit": "g", "parLevel": 1000, "reorderQty": 2000, "price": 0.00045, "vendor": "FruitCo", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Sugar", "category": "Spices", "baseUnit": "g", "parLevel": 3000, "reorderQty": 5000, "price": 0.00004, "vendor": "GrainMasters", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Butter", "category": "Dairy", "baseUnit": "g", "parLevel": 1500, "reorderQty": 3000, "price": 0.00045, "vendor": "DairyFarm", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Lettuce", "category": "Vegetables", "baseUnit": "g", "parLevel": 1500, "reorderQty": 3000, "price": 0.00003, "vendor": "VegSupply", "leadDays": 1, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Eggs", "category": "Dairy", "baseUnit": "piece", "parLevel": 60, "reorderQty": 120, "price": 8, "vendor": "LocalFarm", "leadDays": 1, "conversions": [{ "unit": "dozen", "factor": 12 }] },
+        { "name": "Mayonnaise", "category": "Dairy", "baseUnit": "ml", "parLevel": 2000, "reorderQty": 4000, "price": 0.000012, "vendor": "DairyFarm", "leadDays": 2, "conversions": [{ "unit": "litre", "factor": 1000 }] },
+        { "name": "Tomato", "category": "Vegetables", "baseUnit": "g", "parLevel": 3000, "reorderQty": 5000, "price": 0.00003, "vendor": "VegSupply", "leadDays": 1, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "All-Purpose Flour", "category": "Grains", "baseUnit": "g", "parLevel": 5000, "reorderQty": 8000, "price": 0.00006, "vendor": "GrainMasters", "leadDays": 2, "conversions": [{ "unit": "kg", "factor": 1000 }] },
+        { "name": "Milk", "category": "Dairy", "baseUnit": "ml", "parLevel": 5000, "reorderQty": 8000, "price": 0.000008, "vendor": "DairyFarm", "leadDays": 1, "conversions": [{ "unit": "litre", "factor": 1000 }] }
+      ],
+      "menuItems": [
+        {
+          "name": "Avocado Toast",
+          "category": "Breakfast",
+          "sellingPrice": 320,
+          "recipe": {
+            "ingredients": [
+              { "name": "Avocado", "qty": 120 },
+              { "name": "Bread Loaf", "qty": 2 },
+              { "name": "Eggs", "qty": 1 },
+              { "name": "Butter", "qty": 10 }
+            ]
+          }
+        },
+        {
+          "name": "Cappuccino",
+          "category": "Coffee",
+          "sellingPrice": 180,
+          "recipe": {
+            "ingredients": [
+              { "name": "Coffee Beans", "qty": 18 },
+              { "name": "Milk", "qty": 150 }
+            ]
+          }
+        },
+        {
+          "name": "Club Sandwich",
+          "category": "Mains",
+          "sellingPrice": 350,
+          "recipe": {
+            "ingredients": [
+              { "name": "Bread Loaf", "qty": 3 },
+              { "name": "Eggs", "qty": 2 },
+              { "name": "Lettuce", "qty": 40 },
+              { "name": "Tomato", "qty": 50 },
+              { "name": "Mayonnaise", "qty": 25 }
+            ]
+          }
+        },
+        {
+          "name": "Blueberry Muffin",
+          "category": "Bakery",
+          "sellingPrice": 150,
+          "recipe": {
+            "ingredients": [
+              { "name": "All-Purpose Flour", "qty": 80 },
+              { "name": "Blueberries", "qty": 40 },
+              { "name": "Eggs", "qty": 1 },
+              { "name": "Butter", "qty": 30 },
+              { "name": "Sugar", "qty": 25 }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "hotel-management",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/free-ports.js",
+    "dev": "concurrently -n pos-api,stock-api,pos-ui,stock-ui \"npm run dev:server --prefix HotelPOS\" \"npm run dev:backend --prefix StockRoom\" \"npm run dev:client --prefix HotelPOS\" \"npm run dev:unified --prefix StockRoom/frontend\"",
+    "free-ports": "node scripts/free-ports.js",
+    "dev:hotelpos": "npm run dev --prefix HotelPOS",
+    "dev:stockroom": "npm run dev --prefix StockRoom"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3"
+  }
+}
